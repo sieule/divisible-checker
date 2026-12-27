@@ -4,7 +4,7 @@ A simple, interactive web tool that checks whether an integer is divisible by a 
 
 ## 🚀 Live Demo
 
-Check out the live demo: [https://www.sieu.io.vn/github/divisible-checker](https://www.sieu.io.vn/github/divisible-checker)
+Check out the live demo: [https://sieu.io.vn/github/divisible-checker/](https://sieu.io.vn/github/divisible-checker/)
 
 ## ✨ Features
 
@@ -14,6 +14,7 @@ Check out the live demo: [https://www.sieu.io.vn/github/divisible-checker](https
 - **Instant Results** – Results appear immediately after clicking the "OK" button
 - **Clean Interface** – Simple, user-friendly design with a clear layout
 - **Responsive** – Works on desktop, tablet, and mobile devices
+- **Multi-language Support (VI/EN/JA):** Fully localized in Vietnamese, English, and Japanese with instant, reload-free switching, persistent user preferences (`localStorage`), and embedded translation dictionaries for maximum performance.
 
 ## 🛠️ Technologies Used
 
@@ -35,7 +36,7 @@ divisible-checker/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/lemasieu/divisible-checker.git
+   git clone https://github.com/sieule/divisible-checker.git
    ```
 2. **Navigate to the project folder**   
    ```bash
@@ -76,6 +77,25 @@ Contributions are welcome! Feel free to submit a Pull Request or open an Issue.
 3. Commit your changes (`git commit -m 'Add some amazing feature'`)
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
+
+### 🛠️ For Developers (How to add/edit translations)
+To add a new language or modify existing text:
+1. Open the `script.js` file.
+2. Locate the `DEFAULT_TRANSLATIONS` object.
+3. Add a new language key (e.g., `fr` for French) and provide the translations for all keys. 
+   *Example:*
+   ```javascript
+   const DEFAULT_TRANSLATIONS = {
+     vi: { /* ... */ },
+     en: { /* ... */ },
+     ja: { /* ... */ },
+     // Add new language here:
+     fr: {
+       page_title: "...",
+       // ... other keys
+     }
+   };
+   ```
 
 ## 📄 License
 This project is open-source and available under the MIT License.
